@@ -1,3 +1,5 @@
+"""Write the honest deadline excuse to entry.txt."""
+
 import os
 
 TEXT = (
